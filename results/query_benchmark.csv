@@ -1,0 +1,7 @@
+query_name,with_index,plan_node,median_ms,runs
+load one dirty version,False,Seq Scan,219.811,7
+load one dirty version,True,Index Scan,4.386,7
+error log for one version,False,Seq Scan,66.279,7
+error log for one version,True,Index Only Scan,0.654,7
+one row across all versions,False,Index Scan,55.707,7
+one row across all versions,True,Bitmap Heap Scan,0.106,7

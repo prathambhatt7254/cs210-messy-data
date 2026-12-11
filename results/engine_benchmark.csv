@@ -1,0 +1,17 @@
+dataset,method,engine,runs,avg_repair_ms,avg_load_ms,rows_out,rows_matching_sql
+adult,dedupe,pandas,12,49.7,129.1,361668,361668
+adult,dedupe,sql,12,105.2,,361668,361668
+adult,impute_median_mode,pandas,24,60.0,107.8,723336,723336
+adult,impute_median_mode,sql,24,80.5,,723336,723336
+adult,row_deletion,pandas,24,19.9,108.1,587706,587706
+adult,row_deletion,sql,24,43.7,,587706,587706
+adult,trgm_mapping,pandas,12,1034.9,104.4,361668,361668
+adult,trgm_mapping,sql,12,180.0,,361668,361668
+bank,dedupe,pandas,12,56.9,147.5,414504,414504
+bank,dedupe,sql,12,155.9,,414504,414504
+bank,impute_median_mode,pandas,12,79.2,131.3,414504,414504
+bank,impute_median_mode,sql,12,95.7,,414504,414504
+bank,row_deletion,pandas,12,27.1,125.1,336786,336786
+bank,row_deletion,sql,12,31.3,,336786,336786
+bank,trgm_mapping,pandas,12,589.8,131.9,414504,414504
+bank,trgm_mapping,sql,12,265.7,,414504,414504
