@@ -66,10 +66,10 @@ python src/run_all.py
 ```
 
 Everything is seeded, so a rerun gives the same injected errors and the same model scores
-(timings will differ by machine).
+(timings will differ by machine). 
 
 ## Database design
-Five schemas, so raw data, clean data, corrupted data, repaired data and experiment tracking never mix:
+Five schemas, so raw data, clean data, corrupted data, repaired data and experiment tracking never mix: 
 
 | Schema | Tables | Purpose |
 |---|---|---|
